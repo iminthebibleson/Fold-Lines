@@ -22,6 +22,18 @@ The app is open source, written in Java, and made for Android 12 and newer.
 
 ---
 
+## Live wallpaper in action
+
+<p align="center">
+  <img src="docs/screenshots/live-wallpaper.gif" width="280" alt="Live wallpaper lines changing color with the album art of the playing song">
+</p>
+
+<p align="center">
+  <sub>The lines change color with the album cover of the song that is playing.</sub>
+</p>
+
+---
+
 ## Screenshots
 
 <p align="center">
