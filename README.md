@@ -25,13 +25,24 @@ The app is open source, written in Java, and made for Android 12 and newer.
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/splash.png" width="228" alt="Fold Lines startup animation">
-  <img src="docs/screenshots/album-colors.png" width="228" alt="Album color styles in the settings screen">
-  <img src="docs/screenshots/effects.png" width="228" alt="Touch and depth effects in the settings screen">
+  <img src="docs/screenshots/onboarding-welcome.png" width="228" alt="Onboarding welcome screen with the Fold Lines icon">
+  <img src="docs/screenshots/onboarding-features.png" width="228" alt="Onboarding screen that explains album colors, bass shake, and fold effects">
+  <img src="docs/screenshots/onboarding-permissions.png" width="228" alt="Onboarding permission checklist">
 </p>
 
 <p align="center">
-  <sub>Startup animation &nbsp;·&nbsp; Album color styles &nbsp;·&nbsp; Touch and depth effects</sub>
+  <sub>Onboarding: welcome &nbsp;·&nbsp; What it does &nbsp;·&nbsp; Permissions</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/splash.png" width="168" alt="Fold Lines startup animation">
+  <img src="docs/screenshots/material-you.png" width="168" alt="Material You app color styles in the settings screen">
+  <img src="docs/screenshots/album-colors.png" width="168" alt="Album color styles in the settings screen">
+  <img src="docs/screenshots/effects.png" width="168" alt="Touch and depth effects in the settings screen">
+</p>
+
+<p align="center">
+  <sub>Startup animation &nbsp;·&nbsp; Material You app color &nbsp;·&nbsp; Album colors &nbsp;·&nbsp; Touch and depth</sub>
 </p>
 
 ---
