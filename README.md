@@ -1,5 +1,7 @@
 # Fold Lines
 
+[![Download APK](https://img.shields.io/badge/Download-Latest_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/iminthebibleson/Fold-Lines/releases/latest/download/FoldLines.apk)
+
 **A live wallpaper for foldables. Flowing contour lines that move with your music, your phone, and the way you fold it.**
 
 Fold Lines paints soft, flowing lines across your screen. The lines bend, breathe, and change color with your album art. They sweep out from the crease when you fold or unfold the phone. They also react to bass, tilt, and taps.
