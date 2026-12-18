@@ -1,12 +1,38 @@
-# Fold Lines
+<p align="center">
+  <img src="docs/icon.png" width="132" alt="Fold Lines app icon">
+</p>
 
-[![Download APK](https://img.shields.io/badge/Download-Latest_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/iminthebibleson/Fold-Lines/releases/latest/download/FoldLines.apk)
+<h1 align="center">Fold Lines</h1>
 
-**A live wallpaper for foldables. Flowing contour lines that move with your music, your phone, and the way you fold it.**
+<p align="center">
+  <b>A live wallpaper for foldables. Flowing contour lines that move with your music, your phone, and the way you fold it.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/iminthebibleson/Fold-Lines/releases/latest/download/FoldLines.apk">
+    <img src="https://img.shields.io/badge/Download-Latest_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download latest APK">
+  </a>
+  <img src="https://img.shields.io/badge/Android-12%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 12 or newer">
+  <img src="https://img.shields.io/badge/Design-Material_You_%7C_3_Expressive-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white" alt="Material You and Material 3 Expressive">
+</p>
 
 Fold Lines paints soft, flowing lines across your screen. The lines bend, breathe, and change color with your album art. They sweep out from the crease when you fold or unfold the phone. They also react to bass, tilt, and taps.
 
 The app is open source, written in Java, and made for Android 12 and newer.
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/splash.png" width="228" alt="Fold Lines startup animation">
+  <img src="docs/screenshots/album-colors.png" width="228" alt="Album color styles in the settings screen">
+  <img src="docs/screenshots/effects.png" width="228" alt="Touch and depth effects in the settings screen">
+</p>
+
+<p align="center">
+  <sub>Startup animation &nbsp;·&nbsp; Album color styles &nbsp;·&nbsp; Touch and depth effects</sub>
+</p>
 
 ---
 
@@ -62,8 +88,8 @@ The UI uses only the Android SDK and custom views. It does not need a third-part
 
 ### From a release APK
 
-1. Open the [Releases](https://github.com/iminthebibleson/foldlines/releases) page on your phone.
-2. Download the latest `app-release.apk`.
+1. Tap the **Download Latest APK** badge at the top, or open the [latest release](https://github.com/iminthebibleson/Fold-Lines/releases/latest) on your phone.
+2. Download `FoldLines.apk`.
 3. Allow install from your browser or file manager when Android asks.
 4. Open Fold Lines, finish the short setup, and tap **Set wallpaper**.
 
@@ -108,9 +134,9 @@ keyPassword=your-password
 
 ### Automatic releases on GitHub
 
-Every push to `main` runs the `Build and release APK` workflow. It builds the app and updates the **latest** GitHub Release with the APK file.
+Every push to `main` runs the `Build and release APK` workflow. It builds the app and updates the **latest** GitHub Release with a signed `FoldLines.apk`.
 
-To make signed release APKs on GitHub, add these four repository secrets in **Settings → Secrets and variables → Actions**:
+The workflow reads these four repository secrets in **Settings → Secrets and variables → Actions**:
 
 | Secret | Value |
 | --- | --- |
@@ -125,7 +151,7 @@ Make the base64 value in Git Bash with:
 base64 -w0 foldlines-release.jks
 ```
 
-Without these secrets, the workflow still runs, but it attaches a debug APK named `FoldLines-debug.apk` instead of a signed release APK named `FoldLines.apk`.
+Without these secrets, the workflow still runs, but it attaches a debug APK named `FoldLines-debug.apk` instead of a signed release APK.
 
 ---
 
@@ -144,6 +170,7 @@ app/src/main/java/hct/, palettes/, quantize/, score/, utils/, temperature/, disl
 
 app/src/main/assets/lines.frag    Wallpaper shader
 app/src/main/res/                 App icon and wallpaper metadata
+docs/                             README icon and screenshots
 ```
 
 ---
