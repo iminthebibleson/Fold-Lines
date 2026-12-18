@@ -104,6 +104,27 @@ keyAlias=foldlines
 keyPassword=your-password
 ```
 
+### Automatic releases on GitHub
+
+Every push to `main` runs the `Build and release APK` workflow. It builds the app and updates the **latest** GitHub Release with the APK file.
+
+To make signed release APKs on GitHub, add these four repository secrets in **Settings → Secrets and variables → Actions**:
+
+| Secret | Value |
+| --- | --- |
+| `KEYSTORE_BASE64` | Your keystore file encoded as base64 |
+| `KEYSTORE_PASSWORD` | Your keystore password |
+| `KEY_ALIAS` | Your key alias |
+| `KEY_PASSWORD` | Your key password |
+
+Make the base64 value in Git Bash with:
+
+```bash
+base64 -w0 foldlines-release.jks
+```
+
+Without these secrets, the workflow still runs, but it attaches a debug APK named `FoldLines-debug.apk` instead of a signed release APK named `FoldLines.apk`.
+
 ---
 
 ## Project structure
