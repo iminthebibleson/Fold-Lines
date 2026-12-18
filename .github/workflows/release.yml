@@ -27,7 +27,7 @@ jobs:
           fi
           if [ -n "$SDKMANAGER" ] && [ -x "$SDKMANAGER" ]; then
             yes | "$SDKMANAGER" --licenses > /dev/null || true
-            "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0"
+            "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0" "build-tools;36.0.0"
           else
             echo "sdkmanager not found; using the preinstalled Android SDK"
           fi
